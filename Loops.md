@@ -81,3 +81,13 @@ red vented
 ```
 
 We can also use loops to more easily get to a certain value.
+For example to get to the letter `d`(100 in ASCII) you can just do this:
+```
+sus lime
+lime killed
+[sus red red killed sus lime lime wasWithMe]
+
+sus red
+emergencyMeeting
+```
+In this example, we can just do it without ever modifying red outside of the loop. But this only works because lime (the color selected before) didn't have a value of 0. Otherwise, the loop wouldn't get called once.
