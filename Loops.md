@@ -1,4 +1,4 @@
-## Works in: v0.3+
+**Works in: v0.3+**
 
 You can put parts of your code in brackets `[]` to create a loop. This loop will run until the selected colors sus-meter turns 0.
 For example this code will print the letter A 7 times:
