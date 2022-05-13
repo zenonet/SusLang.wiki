@@ -4,13 +4,13 @@ You can create create native x86 .exe binaries using `SusLang -build` or `SusLan
 The syntax in the CLI goes like this: `SusLang -build <scriptToCompile> <pathForTheExeFile>`<br>
 SusLang binaries created like this are completely independent from the SusLang-CLI, the SusLang-Compiler and Dotnet.
 
-## How the buildEngine works
-### On the BuildEngine Side
+# How the buildEngine works
+## On the BuildEngine Side
 First, the BuildEngine copies the SusLangBuildLoader binary file from the internet. (It is available here: http://api.zenonet.de/SusLang/SusLangBuildLoader.exe)<br>
 Then, the BuildEngine adds the script you want to build to the end of the SusLangBuildLoader-File.<br>
 Lastly, it adds the byte index where the script begins to the end of the file. That's it.
 
-### On the BuildLoader Side
+## On the BuildLoader Side
 When the build loader gets executed, it opens a FileStream to itself and reads the last 8 bytes of the file. <br>
 These are converted into a long (int64) which determines the start index of the script.<br>
 At this point, the BuildLoader just goes to that index and reads the entire script from there.<br>
