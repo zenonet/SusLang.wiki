@@ -96,7 +96,3 @@ he vented
 sus green 
 report //Outputs 6
 ```
-
-
-<br><br><br>
-Examples for division coming soon
