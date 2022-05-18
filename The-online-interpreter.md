@@ -1,4 +1,4 @@
-There an online interpreter for SusLang which can be found here: http://api.zenonet.de/SusLang/.<br>
+There an online interpreter for SusLang which can be found here: http://api.zenonet.de/SusLang/0.4.<br>
 Currently the online interpreter doesn't support user input however this will be fixed soon.
 
 ## How the online interpreter works
