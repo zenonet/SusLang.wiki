@@ -17,3 +17,6 @@
 * created a new, more extendable parser
 * added a debugging API and created a simple debugger for the SusLang CLI
 * added `report` to output a value as a number (handy for math)
+
+# v0.5 (WIP)
+* added the first syntactical sugar! You can now specify a color behind `emergencyMeeting` or `report` to output it's value
