@@ -96,3 +96,43 @@ he vented
 sus green 
 report //Outputs 6
 ```
+
+# Division
+
+Division is a bit more complex (explanation coming soon):
+
+**Works in v0.4+**
+```
+//Set dividend to 10:
+sus red
+he killed
+
+//Set divisor to 2:
+sus blue
+he vented
+he vented
+
+// red / blue = purple
+
+orange wasWith red
+yellow wasWith blue
+sus orange
+[
+    [
+        white wasWith black 
+        orange wasWithMe yellow wasWithMe sus yellow 
+        [
+            sus orange 
+            [
+                sus white
+            ]
+        ] 
+        white vented
+    ]
+    purple vented
+    yellow wasWith blue
+    sus orange
+]
+sus purple
+report //Outputs 5
+```
