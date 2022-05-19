@@ -99,8 +99,9 @@ report //Outputs 6
 
 # Division
 
-Division is a bit more complex (explanation coming soon):
-
+Division is a bit more complex.<br>
+This example was provided by [SandanSpitzhacke](https://github.com/SandanSpitzhacke)<br>
+<br>
 **Works in v0.4+**
 ```
 //Set dividend to 10:
