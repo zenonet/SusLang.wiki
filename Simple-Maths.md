@@ -16,13 +16,13 @@ cyan vented
 sus cyan
 
 [
-//Increase addend 1
-lime vented
+    //Increase addend 1
+    lime vented
 
-//Decrease addend 2
-cyan wasWithMe
+    //Decrease addend 2
+    cyan wasWithMe
 
-//When addend 2 becomes 0, the loop will exit and the addition is done
+    //When addend 2 becomes 0, the loop will exit and the addition is done
 ]
 
 //Output the result
@@ -46,13 +46,13 @@ cyan vented
 sus cyan
 
 [
-//Increase addend 1
-lime vented
+    //Increase addend 1
+    lime vented
 
-//Decrease addend 2
-cyan wasWithMe
+    //Decrease addend 2
+    cyan wasWithMe
 
-//When addend 2 becomes 0, the loop will exit and the addition is done
+    //When addend 2 becomes 0, the loop will exit and the addition is done
 ]
 
 //Output the result
