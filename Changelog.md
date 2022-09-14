@@ -20,3 +20,6 @@
 
 # v0.5 (WIP)
 * added the first syntactical sugar! You can now specify a color behind `emergencyMeeting` or `report` to output it's value
+* added the #define statements:
+    * the #define suspect <color> statement which sets a variable to 65 at the start of executing
+    * the #define keyword <name> <parameters> which allows you to create your own keywords
