@@ -1,11 +1,13 @@
 Define expression are responsible for all ahead-of-time things you can do, like creating a new color or defining a new keyword.
 It is generally recommended to only use `#define` Statements at the beginning of SusLang scripts.
 
+If you are interested in how they actually work, you can find their source code [here].(https://github.com/zenonet/SusLang/blob/master/SusLang.Compiler/Expressions/DefaultExpressions/DefineExpression.cs)
+
 ## #define color
 
 `#define color <color-name>` allows you to create your own color which you can use like any other color.
 
-**Works in v 0.5+**
+**Works in v0.5+**
 
 ```
 #define color neonblack
@@ -55,3 +57,45 @@ cyan vanished
 //This will output 15 because vanished increased it's parameter by 5
 report cyan
 ```
+
+## #define import
+
+The name of this one is a but weird, I might change it some day.<br>
+Anyways, the `#define import <path>` expression allows you to import a SusLang-Library into your current file.<br>
+Here is an example:
+
+**Works in v0.5+**
+
+
+In your mylib.sus file
+```suslang
+#define keyword plus red green
+    //Copy green to blue
+    blue wasWith green
+
+    //Add blue to red
+    sus blue
+    [
+        red vented
+        blue wasWithMe
+    ]
+#define keyword end
+```
+
+In your main file:
+```SusLang
+#define import mylib.sus
+
+red killed
+green vented
+green vented
+green vented
+
+red plus green
+
+report red
+```
+
+As you can see, the `add` keyword is defined in the mylib file but because of the `#define import` Statement, you can still use the keyword in your main file.
+
+This works by simply executing the imported files (in the same context) when parsing the `#define import` Statement. This is far from a clean solution but hey, this is an esolang!
