@@ -23,3 +23,4 @@
 * added the #define statements:
     * the #define suspect <color> statement which sets a variable to 65 at the start of executing
     * the #define keyword <name> <parameters> which allows you to create your own keywords
+* added a way of creating pointers to custom keywords
