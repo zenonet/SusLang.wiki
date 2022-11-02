@@ -10,7 +10,7 @@ red wasWith killed
 This will set red's value to the index of `killed` in the keyword list.
 
 
-# Using a pointer## 
+# Using a pointer
 After creating the pointer, you can now use the color you assigned the pointer to as a keyword.<br>
 Example:
 ```
