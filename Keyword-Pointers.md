@@ -18,3 +18,6 @@ cyan red
 ```
 
 Since `red` points to the keyword `killed`, this will increase `cyan` by 10.
+
+
+> **_NOTE:_** Pointers currently don't work for default keywords like `vented`. You can only create pointers to keywords that were defined using a `#define keyword`-Definition.
